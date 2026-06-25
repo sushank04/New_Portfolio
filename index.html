@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sushank Chandel — Oracle APEX Developer, Oracle Cloud Support, SQL & PL/SQL Developer. Full Stack Developer based in Himachal Pradesh, India." />
+  <meta name="keywords" content="Sushank Chandel, Oracle APEX Developer, Oracle Cloud, PL/SQL, Full Stack Developer, Oracle EBS" />
+  <meta name="author" content="Sushank Chandel" />
+  <meta property="og:title" content="Sushank Chandel | Oracle APEX Developer" />
+  <meta property="og:description" content="Oracle APEX Developer & Full Stack Developer based in India." />
+  <meta property="og:type" content="website" />
+  <title>Sushank Chandel | Oracle APEX Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark-theme">
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Loading Screen -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">Sushank</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <p class="loader-text">Initializing...</p>
+    </div>
+  </div>
+
+  <!-- Particles Background -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>Sushank<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#resume" class="nav-link">Resume</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#certifications" class="nav-link">Certs</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-eyebrow reveal-up">
+          <span class="dot-pulse"></span> Available for opportunities
+        </div>
+        <h1 class="hero-name reveal-up">
+          Sushank<br /><span class="name-accent">Chandel</span>
+        </h1>
+        <div class="hero-title reveal-up">
+          <span class="static-prefix">I build </span>
+          <span class="typed-text" id="typedText"></span>
+          <span class="typed-cursor">|</span>
+        </div>
+        <p class="hero-desc reveal-up">
+          Oracle APEX Developer &amp; Full Stack Developer crafting enterprise solutions and high-performance web experiences. Based in Himachal Pradesh, India.
+        </p>
+        <div class="hero-cta reveal-up">
+          <a href="resume/Sushank_Chandel_Resume.pdf" download="Sushank_Chandel_Resume.pdf" class="btn btn-primary">
+            <i class="fas fa-download"></i> Download CV
+          </a>
+          <button class="btn btn-glass" id="viewCvHero">
+            <i class="fas fa-eye"></i> View CV
+          </button>
+          <a href="#contact" class="btn btn-outline">
+            <i class="fas fa-paper-plane"></i> Contact Me
+          </a>
+        </div>
+        <div class="hero-socials reveal-up">
+          <a href="https://github.com/" target="_blank" class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com/" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="sushankchandel004@gmail.com" class="social-icon" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="hero-visual reveal-right">
+        <div class="profile-ring">
+          <div class="profile-glow-halo"></div>
+          <div class="profile-img-wrap">
+            <img src="assets/image/profile.jpg" alt="Sushank Chandel" class="profile-photo" />
+          </div>
+          <div class="ring ring-1"></div>
+          <div class="ring ring-2"></div>
+          <div class="floating-badge badge-1"><i class="fas fa-database"></i> Oracle EBS</div>
+          <div class="floating-badge badge-2"><i class="fas fa-code"></i> APEX Dev</div>
+          <div class="floating-badge badge-3"><i class="fas fa-cloud"></i> OCI</div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Who I Am</span>
+        <h2 class="section-title">About <span class="accent">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal-left">
+          <p>I'm a <strong>Full Stack Developer</strong> and <strong>Oracle EBS Techno-Functional Consultant</strong> with 7+ months of hands-on experience building responsive web applications and enterprise Oracle solutions.</p>
+          <p>My expertise spans Oracle APEX, PL/SQL, Oracle Cloud Infrastructure, and modern web technologies. I thrive at the intersection of front-end aesthetics and backend efficiency — delivering solutions that look great and perform even better.</p>
+          <p>I've worked on real-world projects including CRM portals, immigration service websites, and enterprise dashboards, always prioritizing clean code, performance, and user experience.</p>
+          <div class="about-info-grid">
+            <div class="info-item"><span class="info-label">Location</span><span>Mandi, HP, India</span></div>
+            <div class="info-item"><span class="info-label">Email</span><span>sushankchandel004@gmail.com</span></div>
+            <div class="info-item"><span class="info-label">Education</span><span>MCA — HPU Shimla</span></div>
+            <div class="info-item"><span class="info-label">Languages</span><span>English, Hindi</span></div>
+          </div>
+        </div>
+        <div class="about-stats reveal-right">
+          <div class="stat-card glass-card">
+            <div class="stat-number" data-target="7">0</div>
+            <div class="stat-suffix">+ mo</div>
+            <div class="stat-label">Experience</div>
+          </div>
+          <div class="stat-card glass-card">
+            <div class="stat-number" data-target="6">0</div>
+            <div class="stat-suffix">+</div>
+            <div class="stat-label">Projects</div>
+          </div>
+          <div class="stat-card glass-card">
+            <div class="stat-number" data-target="5">0</div>
+            <div class="stat-suffix">+</div>
+            <div class="stat-label">Certifications</div>
+          </div>
+          <div class="stat-card glass-card">
+            <div class="stat-number" data-target="15">0</div>
+            <div class="stat-suffix">+</div>
+            <div class="stat-label">Technologies</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">What I Know</span>
+        <h2 class="section-title">Technical <span class="accent">Skills</span></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skills-column reveal-left">
+          <h3 class="skills-group-title">Frontend</h3>
+          <div class="skill-item">
+            <div class="skill-info"><span>HTML5</span><span>92%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>CSS3 / Bootstrap</span><span>88%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>JavaScript (ES6+)</span><span>82%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>React.js</span><span>65%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+          </div>
+        </div>
+        <div class="skills-column reveal-up">
+          <h3 class="skills-group-title">Oracle Stack</h3>
+          <div class="skill-item">
+            <div class="skill-info"><span>Oracle SQL</span><span>85%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>PL/SQL</span><span>80%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>Oracle APEX</span><span>78%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>Oracle EBS R12</span><span>70%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+          </div>
+        </div>
+        <div class="skills-column reveal-right">
+          <h3 class="skills-group-title">Cloud & Tools</h3>
+          <div class="skill-item">
+            <div class="skill-info"><span>Oracle Cloud (OCI)</span><span>72%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>BI Publisher / XML</span><span>75%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>REST / SOAP APIs</span><span>68%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="68"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>Git / GitHub</span><span>80%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+        </div>
+      </div>
+      <!-- Tech Pill Tags -->
+      <div class="tech-tags reveal-up">
+        <span class="tag">Oracle APEX</span><span class="tag">PL/SQL</span>
+        <span class="tag">OCI</span><span class="tag">Oracle EBS</span>
+        <span class="tag">BI Publisher</span><span class="tag">HTML5</span>
+        <span class="tag">CSS3</span><span class="tag">JavaScript</span>
+        <span class="tag">React.js</span><span class="tag">Python</span>
+        <span class="tag">MySQL</span><span class="tag">REST APIs</span>
+        <span class="tag">SQL*Loader</span><span class="tag">Git</span>
+        <span class="tag">Postman</span><span class="tag">HRMS</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section id="experience" class="section experience-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">My Journey</span>
+        <h2 class="section-title">Work <span class="accent">Experience</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <div class="tl-header">
+              <div>
+                <h3 class="tl-role">Full Stack Developer</h3>
+                <span class="tl-company">Abaca Software Development</span>
+              </div>
+              <span class="tl-date">7 Months</span>
+            </div>
+            <ul class="tl-list">
+              <li>Built fully responsive landing pages and multi-page websites (Launchpad74, OnshoreImmigration.com, Abacasys).</li>
+              <li>Achieved 90%+ Lighthouse scores with LCP &lt; 2.5s through performance optimization techniques.</li>
+              <li>Implemented CSS/JS animations, interactive forms, and mobile-first design patterns.</li>
+              <li>Applied SEO best practices, lazy loading, and image compression strategies.</li>
+            </ul>
+            <div class="tl-tags">
+              <span class="tag-sm">HTML/CSS/JS</span><span class="tag-sm">SEO</span><span class="tag-sm">Performance</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item reveal-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <div class="tl-header">
+              <div>
+                <h3 class="tl-role">Oracle EBS Techno-Functional</h3>
+                <span class="tl-company">Academic & Self-Study Projects</span>
+              </div>
+              <span class="tl-date">Ongoing</span>
+            </div>
+            <ul class="tl-list">
+              <li>Designed RTF/XSL BI Publisher report templates for HRMS and GL financial modules.</li>
+              <li>Built end-to-end data migration models (EVTL) using SQL*Loader and PL/SQL procedures.</li>
+              <li>Integrated Oracle EBS REST APIs using UTL_HTTP; tested with Postman using OAuth 2.0.</li>
+              <li>Developed HCM Data Loader (HDL) scripts and GL Journal Import migration models.</li>
+            </ul>
+            <div class="tl-tags">
+              <span class="tag-sm">Oracle EBS</span><span class="tag-sm">PL/SQL</span><span class="tag-sm">BI Publisher</span><span class="tag-sm">HDL</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <div class="tl-header">
+              <div>
+                <h3 class="tl-role">Full Stack Development Trainee</h3>
+                <span class="tl-company">Badatya Pvt Ltd, Delhi</span>
+              </div>
+              <span class="tl-date">6 Months</span>
+            </div>
+            <ul class="tl-list">
+              <li>Completed structured training in HTML, CSS, JavaScript, Python, and MySQL.</li>
+              <li>Built real-world projects demonstrating responsive design and backend logic.</li>
+              <li>Awarded Full-Stack Development certification upon completion.</li>
+            </ul>
+            <div class="tl-tags">
+              <span class="tag-sm">HTML/CSS</span><span class="tag-sm">Python</span><span class="tag-sm">MySQL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">What I've Built</span>
+        <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card glass-card reveal-up">
+          <div class="project-img">
+            <div class="project-img-placeholder pi-1">
+              <i class="fas fa-users-cog"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="#" class="overlay-btn outline" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-category">CRM Portal</span>
+            <h3 class="project-title">ABACA AIM CRM Portal</h3>
+            <p>Enterprise-grade CRM portal built for ABACA AIM with role-based access, lead management, and real-time dashboards.</p>
+            <div class="project-tech">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Oracle APEX</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass-card reveal-up">
+          <div class="project-img">
+            <div class="project-img-placeholder pi-2">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="#" class="overlay-btn outline" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-category">Dashboard</span>
+            <h3 class="project-title">CANWINN Dashboard</h3>
+            <p>Analytics dashboard with interactive charts, KPI cards, and data visualization components for real-time business monitoring.</p>
+            <div class="project-tech">
+              <span>HTML</span><span>CSS</span><span>JS</span><span>Chart.js</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass-card reveal-up">
+          <div class="project-img">
+            <div class="project-img-placeholder pi-3">
+              <i class="fas fa-plane"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="#" class="overlay-btn outline" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-category">Corporate Website</span>
+            <h3 class="project-title">Onshore Immigration</h3>
+            <p>Multi-page immigration services website with mobile-first design, interactive forms, and optimized Core Web Vitals scores.</p>
+            <div class="project-tech">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>SEO</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass-card reveal-up">
+          <div class="project-img">
+            <div class="project-img-placeholder pi-4">
+              <i class="fas fa-briefcase"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="#" class="overlay-btn outline" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-category">Personal Website</span>
+            <h3 class="project-title">Sunil Dhawan Website</h3>
+            <p>Professional personal branding website with smooth animations, portfolio showcase, and contact integration.</p>
+            <div class="project-tech">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass-card reveal-up">
+          <div class="project-img">
+            <div class="project-img-placeholder pi-5">
+              <i class="fas fa-bolt"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="#" class="overlay-btn outline" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-category">Dashboard</span>
+            <h3 class="project-title">NPCL Dashboard</h3>
+            <p>Power utility dashboard for NPCL featuring real-time data feeds, consumption analytics, and admin controls.</p>
+            <div class="project-tech">
+              <span>HTML</span><span>CSS</span><span>JS</span><span>REST API</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass-card reveal-up">
+          <div class="project-img">
+            <div class="project-img-placeholder pi-6">
+              <i class="fas fa-blog"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="#" class="overlay-btn outline" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-category">Content Portal</span>
+            <h3 class="project-title">KritiCS Blog Portal</h3>
+            <p>Content management frontend with blog functionality, document management, and API integration targeting the KritiCS platform.</p>
+            <div class="project-tech">
+              <span>HTML</span><span>CSS</span><span>JS</span><span>REST API</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RESUME ===== -->
+  <section id="resume" class="section resume-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">My Profile</span>
+        <h2 class="section-title">Resume <span class="accent">/ CV</span></h2>
+      </div>
+
+      <!-- Resume Stats -->
+      <div class="resume-stats reveal-up">
+        <div class="rs-card glass-card">
+          <i class="fas fa-briefcase rs-icon"></i>
+          <div class="rs-number" data-target="7">0</div>
+          <div class="rs-unit">+ Months</div>
+          <div class="rs-label">Experience</div>
+        </div>
+        <div class="rs-card glass-card">
+          <i class="fas fa-project-diagram rs-icon"></i>
+          <div class="rs-number" data-target="6">0</div>
+          <div class="rs-unit">+</div>
+          <div class="rs-label">Projects</div>
+        </div>
+        <div class="rs-card glass-card">
+          <i class="fas fa-certificate rs-icon"></i>
+          <div class="rs-number" data-target="5">0</div>
+          <div class="rs-unit">+</div>
+          <div class="rs-label">Certifications</div>
+        </div>
+        <div class="rs-card glass-card">
+          <i class="fas fa-code rs-icon"></i>
+          <div class="rs-number" data-target="15">0</div>
+          <div class="rs-unit">+</div>
+          <div class="rs-label">Technologies</div>
+        </div>
+      </div>
+
+      <!-- Resume Card + Actions -->
+      <div class="resume-main reveal-up">
+        <div class="resume-card glass-card">
+          <div class="resume-card-header">
+            <div class="resume-avatar">SC</div>
+            <div class="resume-card-info">
+              <h3>Sushank Chandel</h3>
+              <p>Oracle APEX Developer | Oracle Cloud Support | SQL &amp; PL/SQL Developer</p>
+              <span class="resume-location"><i class="fas fa-map-marker-alt"></i> Mandi, Himachal Pradesh, India</span>
+            </div>
+            <div class="resume-badge">CV</div>
+          </div>
+          <div class="resume-card-body">
+            <div class="cv-section">
+              <h4><i class="fas fa-graduation-cap"></i> Education</h4>
+              <div class="cv-item">
+                <strong>MCA</strong> — Himachal Pradesh University, Shimla <span class="cv-year">2023–2025 | CGPA: 7.7</span>
+              </div>
+              <div class="cv-item">
+                <strong>BCA</strong> — Himachal Pradesh University, Shimla <span class="cv-year">2019–2022 | 74%</span>
+              </div>
+            </div>
+            <div class="cv-section">
+              <h4><i class="fas fa-tools"></i> Key Skills</h4>
+              <div class="cv-skills-row">
+                <span>Oracle APEX</span><span>PL/SQL</span><span>Oracle EBS R12</span>
+                <span>OCI</span><span>JavaScript</span><span>BI Publisher</span>
+                <span>REST APIs</span><span>Git</span>
+              </div>
+            </div>
+            <div class="cv-section">
+              <h4><i class="fas fa-award"></i> Certifications</h4>
+              <div class="cv-item">Oracle APEX Foundations &bull; Oracle SQL Explorer &bull; Oracle Database Explorer &bull; Oracle Cloud Applications Overview &bull; Oracle AI Vector Search</div>
+            </div>
+          </div>
+          <div class="resume-card-footer">
+            <button class="btn btn-primary resume-btn" id="viewResumeBtn">
+              <i class="fas fa-eye"></i> View Full Resume
+            </button>
+            <a href="/resume/Sushank_Chandel_Resume.pdf" download="Sushank_Chandel_Resume.pdf" class="btn btn-glass resume-btn" id="downloadResumeBtn">
+              <i class="fas fa-download" id="dlIcon"></i> Download PDF
+            </a>
+          </div>
+        </div>
+
+        <div class="resume-preview-panel glass-card">
+          <div class="rp-header">
+            <span><i class="fas fa-file-pdf"></i> Resume Preview</span>
+            <button class="btn-icon" id="openFullPdf" title="Open in new tab"><i class="fas fa-external-link-alt"></i></button>
+          </div>
+          <div class="pdf-embed-wrap">
+            <iframe
+              id="resumeIframe"
+              src="/resume/Sushank_Chandel_Resume.pdf"
+              title="Sushank Chandel Resume"
+              class="pdf-iframe"
+              loading="lazy">
+            </iframe>
+            <div class="pdf-fallback" id="pdfFallback">
+              <i class="fas fa-file-pdf fa-3x"></i>
+              <p>PDF preview unavailable in this browser.</p>
+              <a href="/resume/Sushank_Chandel_Resume.pdf" target="_blank" class="btn btn-primary">Open Resume</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resume Modal -->
+  <div class="modal-overlay" id="resumeModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3><i class="fas fa-file-pdf"></i> Sushank Chandel — Resume</h3>
+        <div class="modal-actions">
+          <a href="/resume/Sushank_Chandel_Resume.pdf" target="_blank" class="btn-icon" title="Open in new tab"><i class="fas fa-external-link-alt"></i></a>
+          <a href="/resume/Sushank_Chandel_Resume.pdf" download="Sushank_Chandel_Resume.pdf" class="btn-icon" title="Download"><i class="fas fa-download"></i></a>
+          <button class="btn-icon close-modal" id="closeModal"><i class="fas fa-times"></i></button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <iframe src="/resume/Sushank_Chandel_Resume.pdf#toolbar=0" class="modal-iframe" title="Resume Preview"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== SERVICES ===== -->
+  <section id="services" class="section services-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">What I Offer</span>
+        <h2 class="section-title">My <span class="accent">Services</span></h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card glass-card reveal-up">
+          <div class="service-icon"><i class="fas fa-database"></i></div>
+          <h3>Oracle APEX Development</h3>
+          <p>Custom Oracle APEX applications, interactive reports, dashboards, and enterprise portals tailored to business needs.</p>
+          <ul class="service-list">
+            <li>APEX Application Design</li>
+            <li>Custom Themes & Plugins</li>
+            <li>RESTful APIs in APEX</li>
+            <li>Interactive Dashboards</li>
+          </ul>
+        </div>
+        <div class="service-card glass-card reveal-up">
+          <div class="service-icon"><i class="fas fa-cloud"></i></div>
+          <h3>Oracle Cloud Support</h3>
+          <p>Oracle Cloud Infrastructure setup, configuration, and ongoing support for enterprise cloud environments.</p>
+          <ul class="service-list">
+            <li>OCI Environment Setup</li>
+            <li>Database as a Service</li>
+            <li>Cloud Security Basics</li>
+            <li>Oracle Fusion Support</li>
+          </ul>
+        </div>
+        <div class="service-card glass-card reveal-up">
+          <div class="service-icon"><i class="fas fa-code"></i></div>
+          <h3>SQL & PL/SQL Development</h3>
+          <p>Complex database procedures, packages, triggers, and data migration scripts with clean, efficient PL/SQL.</p>
+          <ul class="service-list">
+            <li>Stored Procedures & Packages</li>
+            <li>Data Migration (FBDI/HDL)</li>
+            <li>BI Publisher Reports</li>
+            <li>Query Optimization</li>
+          </ul>
+        </div>
+        <div class="service-card glass-card reveal-up">
+          <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+          <h3>Responsive Web Design</h3>
+          <p>High-performance, SEO-optimized websites and web apps with modern UI, smooth animations, and mobile-first design.</p>
+          <ul class="service-list">
+            <li>Mobile-First Development</li>
+            <li>Performance Optimization</li>
+            <li>CSS Animations & Effects</li>
+            <li>90+ Lighthouse Score</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATIONS ===== -->
+  <section id="certifications" class="section certs-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Validated Skills</span>
+        <h2 class="section-title">Certif<span class="accent">ications</span></h2>
+      </div>
+      <div class="certs-grid">
+        <div class="cert-card glass-card reveal-up">
+          <div class="cert-logo"><i class="fas fa-database"></i></div>
+          <div class="cert-info">
+            <h4>Oracle APEX Foundations</h4>
+            <span>Oracle University</span>
+          </div>
+          <div class="cert-badge verified">Verified</div>
+        </div>
+        <div class="cert-card glass-card reveal-up">
+          <div class="cert-logo"><i class="fas fa-table"></i></div>
+          <div class="cert-info">
+            <h4>Oracle SQL Explorer</h4>
+            <span>Oracle University</span>
+          </div>
+          <div class="cert-badge verified">Verified</div>
+        </div>
+        <div class="cert-card glass-card reveal-up">
+          <div class="cert-logo"><i class="fas fa-server"></i></div>
+          <div class="cert-info">
+            <h4>Oracle Database Explorer</h4>
+            <span>Oracle University</span>
+          </div>
+          <div class="cert-badge verified">Verified</div>
+        </div>
+        <div class="cert-card glass-card reveal-up">
+          <div class="cert-logo"><i class="fas fa-cloud"></i></div>
+          <div class="cert-info">
+            <h4>Oracle Cloud Applications Overview</h4>
+            <span>Oracle University</span>
+          </div>
+          <div class="cert-badge verified">Verified</div>
+        </div>
+        <div class="cert-card glass-card reveal-up">
+          <div class="cert-logo"><i class="fas fa-brain"></i></div>
+          <div class="cert-info">
+            <h4>Oracle AI Vector Search Fundamentals</h4>
+            <span>Oracle University</span>
+          </div>
+          <div class="cert-badge verified">Verified</div>
+        </div>
+        <div class="cert-card glass-card reveal-up">
+          <div class="cert-logo"><i class="fas fa-laptop-code"></i></div>
+          <div class="cert-info">
+            <h4>Full-Stack Development</h4>
+            <span>Badatya Pvt Ltd, Delhi</span>
+          </div>
+          <div class="cert-badge">6 Months</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Get In Touch</span>
+        <h2 class="section-title">Contact <span class="accent">Me</span></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <p class="contact-intro">Have a project in mind or want to discuss Oracle EBS or web development? I'd love to hear from you.</p>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div><span>Email</span><a href="mailto:sushankchandel004@gmail.com">sushankchandel004@gmail.com</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+            <div><span>Phone</span><a href="tel:+918580549763">+91-8580549763</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div><span>Location</span><p>Mandi, Himachal Pradesh, India</p></div>
+          </div>
+          <div class="contact-socials">
+            <a href="https://github.com/" target="_blank" class="social-icon"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com/" target="_blank" class="social-icon"><i class="fab fa-linkedin"></i></a>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal-right">
+          <form class="contact-form glass-card" id="contactForm" novalidate>
+            <div class="form-group">
+              <input type="text" id="fromName" name="from_name" placeholder="Your Name" required />
+              <label for="fromName">Your Name</label>
+            </div>
+            <div class="form-group">
+              <input type="email" id="fromEmail" name="from_email" placeholder="Your Email" required />
+              <label for="fromEmail">Your Email</label>
+            </div>
+            <div class="form-group">
+              <input type="text" id="subject" name="subject" placeholder="Subject" required />
+              <label for="subject">Subject</label>
+            </div>
+            <div class="form-group">
+              <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+              <label for="message">Your Message</label>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <span id="btnText"><i class="fas fa-paper-plane"></i> Send Message</span>
+              <span id="btnLoader" style="display:none"><i class="fas fa-spinner fa-spin"></i> Sending...</span>
+            </button>
+            <div class="form-status" id="formStatus"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo"><span class="logo-bracket">&lt;</span>Sushank<span class="logo-bracket">/&gt;</span></div>
+          <p>Oracle APEX Developer &amp; Full Stack Developer crafting enterprise solutions from Himachal Pradesh, India.</p>
+          <div class="footer-socials">
+            <a href="https://github.com/" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="sushankchandel004@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Oracle APEX Dev</a></li>
+            <li><a href="#services">Oracle Cloud Support</a></li>
+            <li><a href="#services">SQL &amp; PL/SQL</a></li>
+            <li><a href="#services">Web Design</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Sushank Chandel. All rights reserved.</p>
+        
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- EmailJS SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
